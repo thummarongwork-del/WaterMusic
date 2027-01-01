@@ -1,19 +1,19 @@
-/* WaterMusic — blue water theme ("shoot songs to the big screen") */
+/* New Year Karaoke Party — Neon Party theme, based on WaterMusic */
 :root {
-  --bg: #04122f;
-  --panel: #0a1f44;
-  --panel-2: #10306b;
-  --line: #1c3f7d;
-  --text: #eaf2ff;
-  --muted: #9db8e4;
-  --accent: #38bdf8;
-  --accent-2: #22d3ee;
-  --on-accent: #04122f;
-  --button-secondary: #113861;
-  --button-secondary-hover: #184e7a;
-  --menu-item: #12315e;
-  --menu-item-hover: #1b4478;
-  --menu-panel: #12315e;
+  --bg: #10051f;
+  --panel: #1b0d30;
+  --panel-2: #291044;
+  --line: #6731a0;
+  --text: #fff2ff;
+  --muted: #c9afd9;
+  --accent: #ff4fd8;
+  --accent-2: #48e5ff;
+  --on-accent: #19051f;
+  --button-secondary: #35134d;
+  --button-secondary-hover: #51206f;
+  --menu-item: #291044;
+  --menu-item-hover: #51206f;
+  --menu-panel: #291044;
   --ok: #34d27b;
   --danger: #ff6b6b;
   --radius: 14px;
@@ -26,8 +26,8 @@
 html, body { margin: 0; min-height: 100%; }
 body {
   background:
-    radial-gradient(1000px 500px at 85% -10%, rgba(34, 211, 238, 0.14), transparent 60%),
-    radial-gradient(900px 500px at -10% 15%, rgba(59, 130, 246, 0.16), transparent 60%),
+    radial-gradient(1000px 500px at 85% -10%, rgba(72, 229, 255, 0.20), transparent 60%),
+    radial-gradient(900px 500px at -10% 15%, rgba(255, 79, 216, 0.18), transparent 60%),
     var(--bg);
   background-attachment: fixed;
   color: var(--text);
@@ -1129,3 +1129,11 @@ header.top .brand { flex: none; }
 @media (prefers-reduced-motion: reduce) {
   .wm-spinner { animation-duration: 2.2s; }
 }
+
+
+/* New Year Karaoke Party branding */
+.party-credit { margin: 28px auto 8px; padding: 12px 16px; color: var(--muted); font-size: 12px; text-align: center; line-height: 1.6; }
+.party-credit a { color: var(--accent-2); text-decoration: none; font-weight: 700; }
+.party-credit a:hover { text-decoration: underline; }
+.brand b { background-image: linear-gradient(90deg, #ff4fd8, #48e5ff, #b78cff); }
+.btn:not(.ghost):not(.danger) { box-shadow: 0 0 18px rgba(255,79,216,.24); }
